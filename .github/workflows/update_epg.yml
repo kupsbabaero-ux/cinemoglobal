@@ -1,0 +1,32 @@
+name: Auto Update CineMo Global EPG
+
+on:
+  schedule:
+    # Tatakbo araw-araw ng 12:05 AM Philippine Time (16:05 UTC)
+    - cron: '5 16 * * *'
+  workflow_dispatch: # Pwede mo ring i-run manually
+
+permissions:
+  contents: write
+
+jobs:
+  build-epg:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Generate EPG XML
+        run: python generate_epg.py
+
+      - name: Commit and push updated EPG
+        run: |
+          git config --local user.email "github-actions[bot]@users.noreply.github.com"
+          git config --local user.name "github-actions[bot]"
+          git add epg.xml
+          git diff --quiet && git diff --staged --quiet || (git commit -m "Auto update EPG $(date +'%Y-%m-%d')" && git push)
