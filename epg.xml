@@ -3,58 +3,6 @@
   <channel id="cinemo.global">
     <display-name>CineMo Global</display-name>
   </channel>
-  <programme start="20261227000000 +0800" stop="20261227010000 +0800" channel="cinemo.global">
-    <title lang="en">Cinekwela</title>
-    <desc lang="en">Watch Cinekwela on CineMo Global.</desc>
-  </programme>
-  <programme start="20261227010000 +0800" stop="20261227030000 +0800" channel="cinemo.global">
-    <title lang="en">Cinesaya</title>
-    <desc lang="en">Watch Cinesaya on CineMo Global.</desc>
-  </programme>
-  <programme start="20261227030000 +0800" stop="20261227050000 +0800" channel="cinemo.global">
-    <title lang="en">Super Sine</title>
-    <desc lang="en">Watch Super Sine on CineMo Global.</desc>
-  </programme>
-  <programme start="20261227050000 +0800" stop="20261227070000 +0800" channel="cinemo.global">
-    <title lang="en">Cineuna</title>
-    <desc lang="en">Watch Cineuna on CineMo Global.</desc>
-  </programme>
-  <programme start="20261227070000 +0800" stop="20261227090000 +0800" channel="cinemo.global">
-    <title lang="en">Cinesigaw</title>
-    <desc lang="en">Watch Cinesigaw on CineMo Global.</desc>
-  </programme>
-  <programme start="20261227090000 +0800" stop="20261227110000 +0800" channel="cinemo.global">
-    <title lang="en">Cinekilig</title>
-    <desc lang="en">Watch Cinekilig on CineMo Global.</desc>
-  </programme>
-  <programme start="20261227110000 +0800" stop="20261227130000 +0800" channel="cinemo.global">
-    <title lang="en">Cinesaya</title>
-    <desc lang="en">Watch Cinesaya on CineMo Global.</desc>
-  </programme>
-  <programme start="20261227130000 +0800" stop="20261227150000 +0800" channel="cinemo.global">
-    <title lang="en">Alamat Ni Agimat</title>
-    <desc lang="en">Watch Alamat Ni Agimat on CineMo Global.</desc>
-  </programme>
-  <programme start="20261227150000 +0800" stop="20261227170000 +0800" channel="cinemo.global">
-    <title lang="en">Cinesiga</title>
-    <desc lang="en">Watch Cinesiga on CineMo Global.</desc>
-  </programme>
-  <programme start="20261227170000 +0800" stop="20261227190000 +0800" channel="cinemo.global">
-    <title lang="en">Cinemo Box Office</title>
-    <desc lang="en">Watch Cinemo Box Office on CineMo Global.</desc>
-  </programme>
-  <programme start="20261227190000 +0800" stop="20261227210000 +0800" channel="cinemo.global">
-    <title lang="en">Markang Daboy</title>
-    <desc lang="en">Watch Markang Daboy on CineMo Global.</desc>
-  </programme>
-  <programme start="20261227210000 +0800" stop="20261227230000 +0800" channel="cinemo.global">
-    <title lang="en">Cinematon</title>
-    <desc lang="en">Watch Cinematon on CineMo Global.</desc>
-  </programme>
-  <programme start="20261227230000 +0800" stop="20261228000000 +0800" channel="cinemo.global">
-    <title lang="en">Cinekwela</title>
-    <desc lang="en">Watch Cinekwela on CineMo Global.</desc>
-  </programme>
   <programme start="20261228000000 +0800" stop="20261228010000 +0800" channel="cinemo.global">
     <title lang="en">Cinekwela</title>
     <desc lang="en">Watch Cinekwela on CineMo Global.</desc>
@@ -384,6 +332,58 @@
     <desc lang="en">Watch Cinematon on CineMo Global.</desc>
   </programme>
   <programme start="20270102230000 +0800" stop="20270103000000 +0800" channel="cinemo.global">
+    <title lang="en">Cinekwela</title>
+    <desc lang="en">Watch Cinekwela on CineMo Global.</desc>
+  </programme>
+  <programme start="20270103000000 +0800" stop="20270103010000 +0800" channel="cinemo.global">
+    <title lang="en">Cinekwela</title>
+    <desc lang="en">Watch Cinekwela on CineMo Global.</desc>
+  </programme>
+  <programme start="20270103010000 +0800" stop="20270103030000 +0800" channel="cinemo.global">
+    <title lang="en">Cinesaya</title>
+    <desc lang="en">Watch Cinesaya on CineMo Global.</desc>
+  </programme>
+  <programme start="20270103030000 +0800" stop="20270103050000 +0800" channel="cinemo.global">
+    <title lang="en">Super Sine</title>
+    <desc lang="en">Watch Super Sine on CineMo Global.</desc>
+  </programme>
+  <programme start="20270103050000 +0800" stop="20270103070000 +0800" channel="cinemo.global">
+    <title lang="en">Cineuna</title>
+    <desc lang="en">Watch Cineuna on CineMo Global.</desc>
+  </programme>
+  <programme start="20270103070000 +0800" stop="20270103090000 +0800" channel="cinemo.global">
+    <title lang="en">Cinesigaw</title>
+    <desc lang="en">Watch Cinesigaw on CineMo Global.</desc>
+  </programme>
+  <programme start="20270103090000 +0800" stop="20270103110000 +0800" channel="cinemo.global">
+    <title lang="en">Cinekilig</title>
+    <desc lang="en">Watch Cinekilig on CineMo Global.</desc>
+  </programme>
+  <programme start="20270103110000 +0800" stop="20270103130000 +0800" channel="cinemo.global">
+    <title lang="en">Cinesaya</title>
+    <desc lang="en">Watch Cinesaya on CineMo Global.</desc>
+  </programme>
+  <programme start="20270103130000 +0800" stop="20270103150000 +0800" channel="cinemo.global">
+    <title lang="en">Alamat Ni Agimat</title>
+    <desc lang="en">Watch Alamat Ni Agimat on CineMo Global.</desc>
+  </programme>
+  <programme start="20270103150000 +0800" stop="20270103170000 +0800" channel="cinemo.global">
+    <title lang="en">Cinesiga</title>
+    <desc lang="en">Watch Cinesiga on CineMo Global.</desc>
+  </programme>
+  <programme start="20270103170000 +0800" stop="20270103190000 +0800" channel="cinemo.global">
+    <title lang="en">Cinemo Box Office</title>
+    <desc lang="en">Watch Cinemo Box Office on CineMo Global.</desc>
+  </programme>
+  <programme start="20270103190000 +0800" stop="20270103210000 +0800" channel="cinemo.global">
+    <title lang="en">Markang Daboy</title>
+    <desc lang="en">Watch Markang Daboy on CineMo Global.</desc>
+  </programme>
+  <programme start="20270103210000 +0800" stop="20270103230000 +0800" channel="cinemo.global">
+    <title lang="en">Cinematon</title>
+    <desc lang="en">Watch Cinematon on CineMo Global.</desc>
+  </programme>
+  <programme start="20270103230000 +0800" stop="20270104000000 +0800" channel="cinemo.global">
     <title lang="en">Cinekwela</title>
     <desc lang="en">Watch Cinekwela on CineMo Global.</desc>
   </programme>
