@@ -3,62 +3,6 @@
   <channel id="cinemo.global">
     <display-name>CineMo Global</display-name>
   </channel>
-  <programme start="20261229000000 +0800" stop="20261229010000 +0800" channel="cinemo.global">
-    <title lang="en">Cinekwela</title>
-    <desc lang="en">Watch Cinekwela on CineMo Global.</desc>
-  </programme>
-  <programme start="20261229010000 +0800" stop="20261229030000 +0800" channel="cinemo.global">
-    <title lang="en">Cinesaya</title>
-    <desc lang="en">Watch Cinesaya on CineMo Global.</desc>
-  </programme>
-  <programme start="20261229030000 +0800" stop="20261229040000 +0800" channel="cinemo.global">
-    <title lang="en">Cineserye</title>
-    <desc lang="en">Watch Cineserye on CineMo Global.</desc>
-  </programme>
-  <programme start="20261229040000 +0800" stop="20261229060000 +0800" channel="cinemo.global">
-    <title lang="en">Super Sine</title>
-    <desc lang="en">Watch Super Sine on CineMo Global.</desc>
-  </programme>
-  <programme start="20261229060000 +0800" stop="20261229080000 +0800" channel="cinemo.global">
-    <title lang="en">Cinetakilya</title>
-    <desc lang="en">Watch Cinetakilya on CineMo Global.</desc>
-  </programme>
-  <programme start="20261229080000 +0800" stop="20261229100000 +0800" channel="cinemo.global">
-    <title lang="en">Cinekomedya</title>
-    <desc lang="en">Watch Cinekomedya on CineMo Global.</desc>
-  </programme>
-  <programme start="20261229100000 +0800" stop="20261229120000 +0800" channel="cinemo.global">
-    <title lang="en">Cinesaya</title>
-    <desc lang="en">Watch Cinesaya on CineMo Global.</desc>
-  </programme>
-  <programme start="20261229120000 +0800" stop="20261229140000 +0800" channel="cinemo.global">
-    <title lang="en">Cineastig</title>
-    <desc lang="en">Watch Cineastig on CineMo Global.</desc>
-  </programme>
-  <programme start="20261229140000 +0800" stop="20261229160000 +0800" channel="cinemo.global">
-    <title lang="en">Cinekamao</title>
-    <desc lang="en">Watch Cinekamao on CineMo Global.</desc>
-  </programme>
-  <programme start="20261229160000 +0800" stop="20261229180000 +0800" channel="cinemo.global">
-    <title lang="en">Cinetawanan</title>
-    <desc lang="en">Watch Cinetawanan on CineMo Global.</desc>
-  </programme>
-  <programme start="20261229180000 +0800" stop="20261229200000 +0800" channel="cinemo.global">
-    <title lang="en">Cinebarako</title>
-    <desc lang="en">Watch Cinebarako on CineMo Global.</desc>
-  </programme>
-  <programme start="20261229200000 +0800" stop="20261229210000 +0800" channel="cinemo.global">
-    <title lang="en">Cineserye</title>
-    <desc lang="en">Watch Cineserye on CineMo Global.</desc>
-  </programme>
-  <programme start="20261229210000 +0800" stop="20261229230000 +0800" channel="cinemo.global">
-    <title lang="en">Cineaksyon</title>
-    <desc lang="en">Watch Cineaksyon on CineMo Global.</desc>
-  </programme>
-  <programme start="20261229230000 +0800" stop="20261230000000 +0800" channel="cinemo.global">
-    <title lang="en">Cinekwela</title>
-    <desc lang="en">Watch Cinekwela on CineMo Global.</desc>
-  </programme>
   <programme start="20261230000000 +0800" stop="20261230010000 +0800" channel="cinemo.global">
     <title lang="en">Cinekwela</title>
     <desc lang="en">Watch Cinekwela on CineMo Global.</desc>
@@ -384,6 +328,62 @@
     <desc lang="en">Watch Cineaksyon on CineMo Global.</desc>
   </programme>
   <programme start="20270104230000 +0800" stop="20270105000000 +0800" channel="cinemo.global">
+    <title lang="en">Cinekwela</title>
+    <desc lang="en">Watch Cinekwela on CineMo Global.</desc>
+  </programme>
+  <programme start="20270105000000 +0800" stop="20270105010000 +0800" channel="cinemo.global">
+    <title lang="en">Cinekwela</title>
+    <desc lang="en">Watch Cinekwela on CineMo Global.</desc>
+  </programme>
+  <programme start="20270105010000 +0800" stop="20270105030000 +0800" channel="cinemo.global">
+    <title lang="en">Cinesaya</title>
+    <desc lang="en">Watch Cinesaya on CineMo Global.</desc>
+  </programme>
+  <programme start="20270105030000 +0800" stop="20270105040000 +0800" channel="cinemo.global">
+    <title lang="en">Cineserye</title>
+    <desc lang="en">Watch Cineserye on CineMo Global.</desc>
+  </programme>
+  <programme start="20270105040000 +0800" stop="20270105060000 +0800" channel="cinemo.global">
+    <title lang="en">Super Sine</title>
+    <desc lang="en">Watch Super Sine on CineMo Global.</desc>
+  </programme>
+  <programme start="20270105060000 +0800" stop="20270105080000 +0800" channel="cinemo.global">
+    <title lang="en">Cinetakilya</title>
+    <desc lang="en">Watch Cinetakilya on CineMo Global.</desc>
+  </programme>
+  <programme start="20270105080000 +0800" stop="20270105100000 +0800" channel="cinemo.global">
+    <title lang="en">Cinekomedya</title>
+    <desc lang="en">Watch Cinekomedya on CineMo Global.</desc>
+  </programme>
+  <programme start="20270105100000 +0800" stop="20270105120000 +0800" channel="cinemo.global">
+    <title lang="en">Cinesaya</title>
+    <desc lang="en">Watch Cinesaya on CineMo Global.</desc>
+  </programme>
+  <programme start="20270105120000 +0800" stop="20270105140000 +0800" channel="cinemo.global">
+    <title lang="en">Cineastig</title>
+    <desc lang="en">Watch Cineastig on CineMo Global.</desc>
+  </programme>
+  <programme start="20270105140000 +0800" stop="20270105160000 +0800" channel="cinemo.global">
+    <title lang="en">Cinekamao</title>
+    <desc lang="en">Watch Cinekamao on CineMo Global.</desc>
+  </programme>
+  <programme start="20270105160000 +0800" stop="20270105180000 +0800" channel="cinemo.global">
+    <title lang="en">Cinetawanan</title>
+    <desc lang="en">Watch Cinetawanan on CineMo Global.</desc>
+  </programme>
+  <programme start="20270105180000 +0800" stop="20270105200000 +0800" channel="cinemo.global">
+    <title lang="en">Cinebarako</title>
+    <desc lang="en">Watch Cinebarako on CineMo Global.</desc>
+  </programme>
+  <programme start="20270105200000 +0800" stop="20270105210000 +0800" channel="cinemo.global">
+    <title lang="en">Cineserye</title>
+    <desc lang="en">Watch Cineserye on CineMo Global.</desc>
+  </programme>
+  <programme start="20270105210000 +0800" stop="20270105230000 +0800" channel="cinemo.global">
+    <title lang="en">Cineaksyon</title>
+    <desc lang="en">Watch Cineaksyon on CineMo Global.</desc>
+  </programme>
+  <programme start="20270105230000 +0800" stop="20270106000000 +0800" channel="cinemo.global">
     <title lang="en">Cinekwela</title>
     <desc lang="en">Watch Cinekwela on CineMo Global.</desc>
   </programme>
